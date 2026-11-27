@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0E14"/>
+  <radialGradient id="g3" cx="50%" cy="30%" r="58%">
+    <stop offset="0%" stop-color="#4D9FFF" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="800" height="500" fill="url(#g3)"/>
+  <!-- Browser Window -->
+  <rect x="76" y="58" width="648" height="384" rx="18" fill="#141821" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <!-- Browser Chrome -->
+  <circle cx="104" cy="82" r="5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="122" cy="82" r="5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="140" cy="82" r="5" fill="rgba(255,255,255,0.2)"/>
+  <rect x="260" y="72" width="280" height="20" rx="10" fill="rgba(255,255,255,0.05)"/>
+  <line x1="76" y1="106" x2="724" y2="106" stroke="rgba(255,255,255,0.08)"/>
+  <!-- Hero Content -->
+  <rect x="116" y="138" width="120" height="20" rx="10" fill="rgba(41,121,255,0.18)" stroke="rgba(77,159,255,0.35)"/>
+  <rect x="116" y="176" width="320" height="22" rx="6" fill="#FFFFFF"/>
+  <rect x="116" y="208" width="250" height="22" rx="6" fill="rgba(255,255,255,0.75)"/>
+  <rect x="116" y="246" width="280" height="10" rx="5" fill="rgba(255,255,255,0.32)"/>
+  <rect x="116" y="278" width="128" height="34" rx="17" fill="#2979FF"/>
+  <!-- Cards Row -->
+  <rect x="116" y="336" width="180" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="310" y="336" width="180" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="504" y="336" width="180" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="#2979FF" stroke-opacity="0.4"/>
+  <!-- Side Preview Card -->
+  <rect x="484" y="138" width="200" height="174" rx="14" fill="#10131A" stroke="rgba(255,255,255,0.09)"/>
+  <circle cx="584" cy="204" r="26" fill="rgba(41,121,255,0.22)" stroke="#4D9FFF" stroke-width="1.5"/>
+  <polygon points="578,194 598,204 578,214" fill="#FFFFFF"/>
+  <rect x="524" y="250" width="120" height="10" rx="5" fill="rgba(255,255,255,0.5)"/>
+  <rect x="544" y="270" width="80" height="8" rx="4" fill="rgba(255,255,255,0.22)"/>
+</svg>

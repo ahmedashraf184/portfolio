@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Ashraf — UI/UX Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Ahmed Ashraf, a UI/UX Designer passionate about creating digital experiences that people love." />
+  <meta name="author" content="Ahmed Ashraf" />
+  <meta name="theme-color" content="#08090D" />
+  <meta property="og:title" content="Ahmed Ashraf — UI/UX Designer" />
+  <meta property="og:description" content="Dark minimal creative UI/UX designer portfolio showcasing design thinking, projects, and case studies." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Manrope, Inter & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">AA</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Floating Capsule Navbar -->
+  <header class="navbar-wrapper" id="top">
+    <nav class="navbar-capsule" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand" aria-label="Ahmed Ashraf Home">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span data-i18n="nav.brand">Ahmed Ashraf</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link is-active" data-nav="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="nav-link" data-nav="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="nav-link" data-nav="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-nav="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.projects">Projects</a></li>
+        <li id="nav-testimonials-item" hidden><a href="#testimonials" class="nav-link" data-nav="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#services" class="nav-link" data-nav="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language to Arabic">
+          <span class="lang-globe" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <span id="lang-toggle-label" data-i18n="nav.langSwitch">AR</span>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link is-active" data-nav="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-nav="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" data-nav="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-nav="experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-nav="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-nav="projects" data-i18n="nav.projects">Projects</a></li>
+        <li id="mobile-nav-testimonials-item" hidden><a href="#testimonials" class="mobile-nav-link" data-nav="testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-nav="services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section section-anchor" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-gradient-orb orb-1"></div>
+        <div class="hero-gradient-orb orb-2"></div>
+        <div class="hero-grid-overlay"></div>
+        <canvas id="hero-particles"></canvas>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-reveal" style="--reveal-delay: 0.05s">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">UI/UX DESIGNER • DIGITAL PRODUCT THINKER</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title hero-reveal" style="--reveal-delay: 0.14s" data-i18n="hero.title">
+            AHMED ASHRAF
+          </h1>
+
+          <p class="hero-role hero-reveal" style="--reveal-delay: 0.22s" data-i18n="hero.role">
+            UI/UX Designer
+          </p>
+
+          <p class="hero-intro hero-reveal" style="--reveal-delay: 0.30s" data-i18n="hero.intro">
+            "I'm Ahmed Ashraf, a UI/UX Designer passionate about creating digital experiences that people love."
+          </p>
+
+          <div class="hero-cta-group hero-reveal" style="--reveal-delay: 0.38s">
+            <a href="#projects" class="btn btn-primary magnetic" data-magnetic>
+              <span data-i18n="hero.ctaWork">View My Work</span>
+              <svg class="icon-directional" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic" data-magnetic>
+              <span data-i18n="hero.ctaTalk">Let's Talk</span>
+            </a>
+            <a id="hero-cv-btn" href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="btn btn-ghost">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="hero.ctaCv">Download My CV</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Placeholder Frame -->
+        <div class="hero-visual hero-reveal" style="--reveal-delay: 0.25s">
+          <div class="portrait-frame" id="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <img
+              id="hero-portrait-img"
+              src="assets/images/profile.jpeg"
+              alt="Ahmed Ashraf — UI/UX Designer"
+              class="portrait-image"
+              loading="eager"
+            />
+            <!-- Shown automatically if assets/images/profile/profile.jpg is not yet added -->
+            <div id="hero-portrait-placeholder" class="portrait-placeholder">
+              
+             
+              <code class="portrait-placeholder-path"><img src="assets/images/profile.jpeg" alt=""></code>
+            </div>
+            <div class="portrait-badge">
+              <span class="portrait-badge-dot" aria-hidden="true"></span>
+              <span id="hero-availability-text">Open to UI/UX Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll to About section">
+        <span data-i18n="hero.scrollHint">Scroll to explore</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section section-alt section-anchor" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="about.label">01 / ABOUT ME</span>
+          <h2 id="about-heading" class="section-title" data-i18n="about.heading">Designing with empathy, structure, and purpose.</h2>
+          <p class="section-lead" data-i18n="about.lead">
+            I combine analytical thinking from a Financial Accounting background with human-centered UI/UX design to create intuitive, well-structured digital products.
+          </p>
+        </div>
+
+        <div class="about-bento">
+          <article class="glass-card spotlight-card about-card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <h3 class="card-title" data-i18n="about.philosophyTitle">Design Philosophy</h3>
+            <p class="card-text" data-i18n="about.philosophyText">
+              Great design feels effortless. Every screen should reduce cognitive load, clarify intent, and guide users smoothly toward their goals without visual noise.
+            </p>
+          </article>
+
+          <article class="glass-card spotlight-card about-card reveal" style="--reveal-delay: 0.08s">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3 class="card-title" data-i18n="about.approachTitle">Creative Approach</h3>
+            <p class="card-text" data-i18n="about.approachText">
+              I start by understanding user pain points and business context, map clear information architecture and user flows, validate early wireframes, and polish reusable UI systems in Figma.
+            </p>
+          </article>
+
+          <aside class="glass-card spotlight-card about-info-card reveal" style="--reveal-delay: 0.16s">
+            <h3 class="card-title" data-i18n="about.infoTitle">Profile Overview</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt data-i18n="about.infoNameLabel">Name</dt>
+                <dd data-i18n="about.infoNameValue">Ahmed Ashraf</dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="about.infoRoleLabel">Discipline</dt>
+                <dd data-i18n="about.infoRoleValue">UI/UX Designer</dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="about.infoEducationLabel">Background</dt>
+                <dd data-i18n="about.infoEducationValue">B.Com, Mansoura University</dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="about.infoFocusLabel">Primary Tool</dt>
+                <dd data-i18n="about.infoFocusValue">Figma (Intermediate)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Factual Portfolio Metrics (dynamically computed from actual site data) -->
+        <div class="stats-grid reveal" style="--reveal-delay: 0.12s">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-projects-count">0</span>
+            <span class="stat-label" data-i18n="about.statsProjects">Case Studies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-skills-count">10</span>
+            <span class="stat-label" data-i18n="about.statsSkills">Core UX Skills</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-certs-count">2</span>
+            <span class="stat-label" data-i18n="about.statsCertificates">UI/UX Certificates</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-services-count">6</span>
+            <span class="stat-label" data-i18n="about.statsServices">Design Services</span>
+          </div>
+        </div>
+
+        <!-- Skill Highlights -->
+        <div class="about-highlights reveal" style="--reveal-delay: 0.18s">
+          <span class="highlights-label" data-i18n="about.highlightsTitle">Core Highlights</span>
+          <div class="highlights-pills">
+            <span class="pill-tag">Figma</span>
+            <span class="pill-tag">UX Research</span>
+            <span class="pill-tag">Information Architecture</span>
+            <span class="pill-tag">Wireframing</span>
+            <span class="pill-tag">Interactive Prototyping</span>
+            <span class="pill-tag">Design Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-anchor" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="education.label">02 / EDUCATION & CERTIFICATIONS</span>
+          <h2 id="education-heading" class="section-title" data-i18n="education.heading">Academic foundation & specialized design training.</h2>
+          <p class="section-lead" data-i18n="education.subtitle">
+            Combining structured analytical education with dedicated UI/UX design certifications.
+          </p>
+        </div>
+
+        <div class="education-layout">
+          <!-- Academic Degree Card -->
+          <article class="glass-card spotlight-card degree-card reveal">
+            <div class="degree-header">
+              <span class="badge-blue" data-i18n="education.academicBadge">Academic Degree</span>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+            </div>
+            <h3 class="degree-university" data-i18n="education.university">Mansoura University</h3>
+            <p class="degree-faculty" data-i18n="education.faculty">Faculty of Commerce</p>
+            <div class="degree-meta">
+              <div class="degree-meta-item">
+                <span class="meta-label" data-i18n="education.majorLabel">Major</span>
+                <span class="meta-value" data-i18n="education.majorValue">Financial Accounting</span>
+              </div>
+              <div class="degree-meta-item">
+                <span class="meta-label" data-i18n="education.statusLabel">Status</span>
+                <span class="meta-value status-pill" data-i18n="education.statusValue">Graduate</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certifications Column -->
+          <div class="certifications-column">
+            <h3 class="subsection-title reveal" data-i18n="education.certsHeading">UI/UX Certifications</h3>
+            <div id="certificates-grid" class="certificates-grid">
+              <!-- Dynamically rendered from SITE_CONFIG.certificates -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE SECTION -->
+    <section id="experience" class="section section-alt section-anchor" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="experience.label">03 / EXPERIENCE</span>
+          <h2 id="experience-heading" class="section-title" data-i18n="experience.heading">Training, collaboration & career readiness.</h2>
+          <p class="section-lead" data-i18n="experience.subtitle">
+            Structured to distinguish professional employment, specialized training programs, and collaborative product work.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter experience by type">
+          <button type="button" class="filter-btn is-active" data-exp-filter="all" role="tab" aria-selected="true" data-i18n="experience.filterAll">All</button>
+          <button type="button" class="filter-btn" data-exp-filter="employment" role="tab" aria-selected="false" data-i18n="experience.filterEmployment">Employment</button>
+          <button type="button" class="filter-btn" data-exp-filter="training" role="tab" aria-selected="false" data-i18n="experience.filterTraining">Training</button>
+          <button type="button" class="filter-btn" data-exp-filter="collaborative" role="tab" aria-selected="false" data-i18n="experience.filterCollaborative">Collaborative</button>
+        </div>
+
+        <div id="experience-timeline" class="experience-timeline">
+          <!-- Dynamically rendered from SITE_CONFIG.experience -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS SECTION -->
+    <section id="skills" class="section section-anchor" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="skills.label">04 / SKILLS & TOOLKIT</span>
+          <h2 id="skills-heading" class="section-title" data-i18n="skills.heading">Crafted workflows from research to design systems.</h2>
+          <p class="section-lead" data-i18n="skills.subtitle">
+            Focused on clarity, usability, and scalable interface architecture.
+          </p>
+        </div>
+
+        <!-- Primary Design Tool Spotlight (Figma: Intermediate — No fake percentages) -->
+        <div class="glass-card spotlight-card figma-spotlight reveal">
+          <div class="figma-brand">
+            <div class="figma-logo" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+            </div>
+            <div>
+              <div class="figma-title-row">
+                <h3 class="figma-title" data-i18n="skills.figmaTitle">Figma</h3>
+                <span class="level-badge" data-i18n="skills.figmaLevel">Intermediate</span>
+              </div>
+              <p class="figma-desc" data-i18n="skills.figmaDesc">
+                Auto Layout, interactive prototyping, component variants, tokens, and collaborative handoff.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subsection-title skills-subheading reveal" data-i18n="skills.uxHeading">Core UX & UI Competencies</h3>
+        <div id="skills-grid" class="skills-grid">
+          <!-- Dynamically rendered from translations.skills.items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION (BENTO GRID) -->
+    <section id="projects" class="section section-alt section-anchor" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="projects.label">05 / SELECTED WORK</span>
+          <h2 id="projects-heading" class="section-title" data-i18n="projects.heading">Projects & UX Case Studies</h2>
+          <p class="section-lead" data-i18n="projects.subtitle">
+            Explore concept case studies and interface explorations rendered dynamically from js/projects.js.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-project-filter="all" role="tab" aria-selected="true" data-i18n="projects.filters.all">All</button>
+          <button type="button" class="filter-btn" data-project-filter="Mobile App" role="tab" aria-selected="false" data-i18n="projects.filters.Mobile App">Mobile App</button>
+          <button type="button" class="filter-btn" data-project-filter="Website" role="tab" aria-selected="false" data-i18n="projects.filters.Website">Website</button>
+          <button type="button" class="filter-btn" data-project-filter="Dashboard" role="tab" aria-selected="false" data-i18n="projects.filters.Dashboard">Dashboard</button>
+          <button type="button" class="filter-btn" data-project-filter="UX Case Study" role="tab" aria-selected="false" data-i18n="projects.filters.UX Case Study">UX Case Study</button>
+          <button type="button" class="filter-btn" data-project-filter="Other" role="tab" aria-selected="false" data-i18n="projects.filters.Other">Other</button>
+        </div>
+
+        <!-- Dynamic Bento Grid (no hardcoded cards) -->
+        <div id="projects-grid" class="projects-bento-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. TESTIMONIALS SECTION (Auto-hidden when TESTIMONIALS_DATA is empty) -->
+    <section id="testimonials" class="section section-anchor" aria-labelledby="testimonials-heading" hidden>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="testimonials.label">06 / TESTIMONIALS</span>
+          <h2 id="testimonials-heading" class="section-title" data-i18n="testimonials.heading">Words from collaborators & peers.</h2>
+          <p class="section-lead" data-i18n="testimonials.subtitle">
+            Feedback from people I have worked and trained alongside.
+          </p>
+        </div>
+
+        <div id="testimonials-grid" class="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICES SECTION -->
+    <section id="services" class="section section-anchor" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="services.label">07 / SERVICES</span>
+          <h2 id="services-heading" class="section-title" data-i18n="services.heading">How I can help your product.</h2>
+          <p class="section-lead" data-i18n="services.subtitle">
+            End-to-end design support tailored for web, mobile, and SaaS experiences.
+          </p>
+        </div>
+
+        <div id="services-grid" class="services-grid">
+          <!-- Dynamically rendered from translations.services.items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. GET IN TOUCH SECTION -->
+    <section id="contact" class="section section-alt section-anchor" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-i18n="contact.label">08 / GET IN TOUCH</span>
+          <h2 id="contact-heading" class="section-title" data-i18n="contact.heading">Let's build something thoughtful together.</h2>
+          <p class="section-lead" data-i18n="contact.subtitle">
+            Available for UI/UX opportunities, freelance collaborations, and product design conversations. Reach out directly or send a message below.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Details Card -->
+          <aside class="glass-card spotlight-card contact-info-card reveal">
+            <h3 class="card-title" data-i18n="contact.channelsTitle">Direct Channels</h3>
+
+            <div class="contact-channels">
+              <div class="contact-channel-item">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label" data-i18n="contact.emailLabel">Email</span>
+                  <a id="contact-email-link" href="elmorsy401@gmail.com" class="channel-value">ahmed.ashraf.uiux@example.com</a>
+                </div>
+                <button type="button" id="copy-email-btn" class="copy-btn" data-i18n="contact.copyEmail">Copy Email</button>
+              </div>
+
+              <a id="contact-whatsapp-link" href="https://wa.me/qr/201552920915" target="_blank" rel="noopener noreferrer" class="contact-channel-item channel-link">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label" data-i18n="contact.whatsappLabel">WhatsApp</span>
+                  <span id="contact-whatsapp-text" class="channel-value">+201552920915</span>
+                </div>
+                <svg class="channel-arrow icon-directional" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+
+            <div class="social-grid">
+              <a id="contact-linkedin-link" href="https://www.linkedin.com/in/ahmed-ashraf-uiux/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span data-i18n="contact.linkedinLabel">LinkedIn</span>
+                <svg class="icon-directional" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+              <a id="contact-behance-link" href="https://www.behance.net/ahmedashraf7333310" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span data-i18n="contact.behanceLabel">Behance</span>
+                <svg class="icon-directional" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+              <a id="contact-dribbble-link" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span data-i18n="contact.dribbbleLabel">Dribbble</span>
+                <svg class="icon-directional" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Frontend-Only Mailto Contact Form -->
+          <form id="contact-form" class="glass-card spotlight-card contact-form-card reveal" style="--reveal-delay: 0.1s" novalidate>
+            <h3 class="card-title" data-i18n="contact.formTitle">Send a Message</h3>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="contact-name" data-i18n="contact.nameLabel">Your Name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Enter your name" />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" data-i18n="contact.emailInputLabel">Your Email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="you@example.com" />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject" data-i18n="contact.subjectLabel">Subject</label>
+              <input id="contact-subject" name="subject" type="text" required data-i18n-placeholder="contact.subjectPlaceholder" placeholder="Project inquiry or opportunity" />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" data-i18n="contact.messageLabel">Message</label>
+              <textarea id="contact-message" name="message" rows="5" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Tell me about your project, timeline, or idea..."></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary magnetic" data-magnetic>
+                <span data-i18n="contact.sendButton">Open in Email App</span>
+                <svg class="icon-directional" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <p class="form-static-note" data-i18n="contact.formNote">
+                Static site notice: Submitting validates your message and opens your default email client via mailto (no data is stored on a server).
+              </p>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" data-i18n="nav.brand">Ahmed Ashraf</a>
+          <p class="footer-role" data-i18n="footer.role">UI/UX Designer</p>
+          <p class="footer-tagline" data-i18n="footer.tagline">Designing clear, human-centered interfaces with precision and intent.</p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-heading" data-i18n="footer.quickNav">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h4 class="footer-heading" data-i18n="footer.socialTitle">Connect</h4>
+          <ul class="footer-links">
+            <li><a id="footer-email-link" href="mailto:ahmed.ashraf.uiux@example.com" data-i18n="contact.emailLabel">Email</a></li>
+            <li><a id="footer-linkedin-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact.linkedinLabel">LinkedIn</a></li>
+            <li><a id="footer-behance-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact.behanceLabel">Behance</a></li>
+            <li><a id="footer-dribbble-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact.dribbbleLabel">Dribbble</a></li>
+            <li><a id="footer-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact.whatsappLabel">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          <span data-i18n="footer.copyrightPrefix">©</span>
+          <span id="current-year">2026</span>
+          <span data-i18n="footer.copyrightSuffix">Ahmed Ashraf. All rights reserved.</span>
+        </p>
+
+        <button type="button" id="back-to-top" class="back-to-top">
+          <span data-i18n="footer.backToTop">Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Certificates -->
+  <div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-labelledby="image-modal-title" hidden>
+    <div class="image-modal-backdrop" data-close-modal></div>
+    <div class="image-modal-content">
+      <div class="image-modal-header">
+        <h3 id="image-modal-title" class="image-modal-title"></h3>
+        <button type="button" id="image-modal-close" class="image-modal-close" aria-label="Close preview" data-close-modal>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="image-modal-body">
+        <img id="image-modal-img" src="assets/images/profile.jpeg" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (ordered cleanly, zero external frameworks) -->
+  <script src="js/config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

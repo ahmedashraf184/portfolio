@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study — Ahmed Ashraf | UI/UX Designer</title>
+  <meta name="description" content="Detailed UI/UX case study by Ahmed Ashraf." />
+  <meta name="theme-color" content="#08090D" />
+
+  <!-- Google Fonts: Manrope, Inter & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body class="case-study-page">
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Floating Capsule Navbar (Case Study Context) -->
+  <header class="navbar-wrapper">
+    <nav class="navbar-capsule navbar-case-study" aria-label="Case Study Navigation">
+      <a href="../index.html#projects" class="case-back-link">
+        <svg class="icon-directional-back" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        <span data-i18n="caseStudy.backToProjects">Back to Projects</span>
+      </a>
+
+      <a href="../index.html" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span data-i18n="nav.brand">Ahmed Ashraf</span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="../index.html#contact" class="btn-nav-contact" data-i18n="nav.contact">Contact</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language to Arabic">
+          <span class="lang-globe" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <span id="lang-toggle-label" data-i18n="nav.langSwitch">AR</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="case-study-main" class="case-study-main">
+    <!-- Dynamically populated by js/project-details.js -->
+    <div id="case-study-root" class="container"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom footer-bottom-compact">
+        <p class="copyright">
+          <span data-i18n="footer.copyrightPrefix">©</span>
+          <span id="current-year">2026</span>
+          <span data-i18n="footer.copyrightSuffix">Ahmed Ashraf. All rights reserved.</span>
+        </p>
+
+        <button type="button" id="back-to-top" class="back-to-top">
+          <span data-i18n="footer.backToTop">Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../js/config.js"></script>
+  <script src="../js/translations.js"></script>
+  <script src="../js/language.js"></script>
+  <script src="../js/projects.js"></script>
+  <script src="../js/project-details.js"></script>
+</body>
+</html>
